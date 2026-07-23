@@ -1,5 +1,6 @@
-[Welcome to the piano wiki!
-](https://github.com/aibolem/piano/wiki/Home/)
+[Welcome to the piano wiki!](https://github.com/aibolem/piano/wiki/Home/)
+
+lokalt:  G:\Clones_github\piano_calbracker\2\piano-deploy-frontend\piano-deploy-frontend
 
 https://aibolem.github.io/piano/
 
