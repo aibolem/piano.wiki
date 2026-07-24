@@ -8,3 +8,21 @@ https://aibolem.github.io/piano/
 
 
 ![image](https://github.com/aibolem/piano/assets/102619282/02d7f2f7-09d0-46ca-aaf7-5755c2a2c8fa)
+
+
+
+https://www.youtube.com/watch?v=ksw2dD-lW6M
+
+<img width="543" height="310" alt="image" src="https://github.com/user-attachments/assets/7a91ef31-122e-4527-b416-2af90a2661e2" />
+
+
+https://www.youtube.com/watch?v=jq8BxYD4ZD0
+
+<img width="518" height="289" alt="image" src="https://github.com/user-attachments/assets/a5bd0584-c765-4cbf-9920-b0510ee3b2e5" />
+
+
+https://www.youtube.com/watch?v=D874tXSW7kM
+
+<img width="529" height="294" alt="image" src="https://github.com/user-attachments/assets/6eaf667f-87b3-4105-84ea-08f3ba251f5b" />
+
+
