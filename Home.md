@@ -15,11 +15,13 @@ https://www.youtube.com/watch?v=ksw2dD-lW6M
 
 <img width="543" height="310" alt="image" src="https://github.com/user-attachments/assets/7a91ef31-122e-4527-b416-2af90a2661e2" />
 
+# first note
 
 https://www.youtube.com/watch?v=jq8BxYD4ZD0
 
 <img width="518" height="289" alt="image" src="https://github.com/user-attachments/assets/a5bd0584-c765-4cbf-9920-b0510ee3b2e5" />
 
+# last note
 
 https://www.youtube.com/watch?v=D874tXSW7kM
 
