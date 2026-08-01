@@ -7,16 +7,6 @@
 lokalt:  G:\Clones_github\piano_calbracker\2\piano-deploy-frontend\piano-deploy-frontend
 
 <img width="182" height="383" alt="image" src="https://github.com/user-attachments/assets/86157506-be10-4aaf-b37e-163b0d677421" />
-
-
-https://aibolem.github.io/piano/
-
-![image](https://github.com/aibolem/piano/assets/102619282/8ab661ed-0239-4450-9b19-da8bb4653484)
-
-
-![image](https://github.com/aibolem/piano/assets/102619282/02d7f2f7-09d0-46ca-aaf7-5755c2a2c8fa)
-
-
 ___
 
 # Modified to Chemical Piano by barionleg Aibolem @20260801  13:10
@@ -34,6 +24,15 @@ https://youtu.be/1f3L3tT0nS0
 
 ___
 ___
+
+
+https://aibolem.github.io/piano/
+
+![image](https://github.com/aibolem/piano/assets/102619282/8ab661ed-0239-4450-9b19-da8bb4653484)
+
+
+![image](https://github.com/aibolem/piano/assets/102619282/02d7f2f7-09d0-46ca-aaf7-5755c2a2c8fa)
+
 
 https://www.youtube.com/watch?v=ksw2dD-lW6M
 
