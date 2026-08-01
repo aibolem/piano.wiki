@@ -1,3 +1,11 @@
+lokalt:  E:\WEBB_OFFLINE\clock_chords_Hiroaki_Tsushima
+
+
+Past lifes dejavues
+
+___
+___
+
 
 https://www.leafwindow.com/en/sound-frequencies-of-88-piano-keys-and-web-audio-api-en/
 
