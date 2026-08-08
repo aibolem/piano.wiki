@@ -34,6 +34,9 @@ you need all that .csv translated to .json format in your data(base), to get sea
 
 good luck!
 
+<img width="938" height="415" alt="image" src="https://github.com/user-attachments/assets/1671c2c1-2af8-4217-b24b-537255de5ed1" />
+
+
 Once we could build a flyng machines by small pieces, and there will be a hugh market (bazaar) of such details (used or a new) ...
 
 Evolute with me ...
