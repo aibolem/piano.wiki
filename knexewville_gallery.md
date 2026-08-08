@@ -1,5 +1,9 @@
 [Welcome to the knexewville_gallery wiki!](https://github.com/aibolem/knexewville_gallery/wiki/Home/)
 
+to fitt rhames on the wall or "lego puzzled" images ...
+
+lokalt:
+
 
 G:/Clones_github/knexewville_gallery/knexewville_gallery-main/knexewville_gallery-main/index.html
 
