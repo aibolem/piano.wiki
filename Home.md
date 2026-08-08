@@ -10,6 +10,8 @@ lokalt:  G:\Clones_github\piano_calbracker\2\piano-deploy-frontend\piano-deploy-
 ___
 
 # Modified to Chemical Piano by barionleg Aibolem @20260801  13:10
+
+https://www.schillmania.com/projects/soundmanager2/doc/getstarted/
 ___
 
 
