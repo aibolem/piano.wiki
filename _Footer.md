@@ -16,7 +16,7 @@ ___
 
 https://en.wikipedia.org/wiki/Joseph_Schillinger
 
-# Joseph = JSON e Ph & hillinger, where Sc = City Вуз ... ქალაქელი 'კინ_ტიი' ~~კინტო~~
+# Joseph = JSON e Ph & hillinger, where Sc (ck; kc) = City Вуз ... ქალაქელი 'კინ_ტიი' ~~კინტო~~
 
 <img width="920" height="349" alt="image" src="https://github.com/user-attachments/assets/5a44ef0e-9e40-4537-b356-b7baabdc8ccd" />
 
