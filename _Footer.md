@@ -11,6 +11,13 @@ https://www.leafwindow.com/en/sound-frequencies-of-88-piano-keys-and-web-audio-a
 
 <img width="592" height="540" alt="image" src="https://github.com/user-attachments/assets/4232a9d3-ffd5-4a3f-9e85-ad3ee1070a3c" />
 
+https://en.wikipedia.org/wiki/Joseph_Schillinger
+
+Joseph = JSON e Ph & hillinger, where Sc = City Вуз ... ქალაქელი 'კინ_ტიი' ~~კინტო~~
+
+<img width="920" height="349" alt="image" src="https://github.com/user-attachments/assets/5a44ef0e-9e40-4537-b356-b7baabdc8ccd" />
+
+
 
 
 ```
