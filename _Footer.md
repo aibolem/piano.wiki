@@ -29,6 +29,13 @@ ___
 
 more on: https://github.com/barionleg/pz-editord/wiki
 
+<img width="250" height="366" alt="image" src="https://github.com/user-attachments/assets/46c9e94c-dba0-4836-a0f9-64465d0993fb" />
+<img width="80" height="73" alt="image" src="https://github.com/user-attachments/assets/cdd541c5-6b48-4c97-a42d-3e26681d12d2" />
+
+Valerie [Sutton](https://en.wikipedia.org/wiki/Valerie_Sutton) in a dance pose... ...and its corresponding "Sutton DanceWriting" [notation](https://github.com/aibolem/conlanging-solresol-austereich/wiki/abc-буквица-kruk) kruk ... скрюск ...
+
+P.S. Süt_კნეინჼაა_ს როლის შემსრულებელიც გამოჩნდა ...
+
 ___
 ___
 ___
