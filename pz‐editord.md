@@ -11,3 +11,7 @@ https://barionleg.github.io/pz-editord/pzindex.html
 https://en.wikipedia.org/wiki/Z_notation
 
 <img width="954" height="412" alt="image" src="https://barionleg.github.io/Z-Editor/src/assets/Agendacumple_en_Z.svg"/>
+
+
+[<img width="654" height="537" alt="image" src="https://github.com/user-attachments/assets/fe925496-c9a7-43dd-bc10-4d61bc98ece1" />
+](https://github.com/barionleg/pz-editord/wiki)
