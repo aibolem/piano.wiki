@@ -1,0 +1,14 @@
+[<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/13ea273d-3904-4426-8eab-b103206f9f75" />](https://timidity.jp/)
+
+
+[timidity](http://timidity.s11.xrea.com/index.en.html)
+
+[JÅPØჼ site](http://www.asahi-net.or.jp/~gb7t-ngm/timidity/)
+
+[wather = eau (Loo)](https://sca.uwaterloo.ca/sca/www.cgs.fi/tt/timidity/)
+
+___
+___
+
+SPECTRUM & more
+ 
