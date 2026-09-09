@@ -10,5 +10,7 @@
 ___
 ___
 
+localt:  G:/Clones_github/color-spectrum/fxtbook.pdf
+
 SPECTRUM & more
  
