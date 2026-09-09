@@ -13,4 +13,9 @@ ___
 localt:  G:/Clones_github/color-spectrum/fxtbook.pdf
 
 SPECTRUM & more
- 
+
+[fxbook](https://aibolem.github.io/melodia-d3e/kodbook/fxtbook.pdf) via [color-spectrum](https://github.com/aibolem/color-spectrum/wiki)
+
+https://aibolem.github.io/melodia-d3e/kodbook/fxtbook.pdf
+
+<img width="470" height="385" alt="image" src="https://github.com/user-attachments/assets/47402555-8f0c-44ab-88d3-039abb2e2b8f" />
