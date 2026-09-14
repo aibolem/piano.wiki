@@ -1,5 +1,7 @@
 [Welcome to the piano wiki!](https://github.com/aibolem/piano/wiki/Home/)
 
+avoid CORS restrictions local: file:///G:/Clones_github/piano_calbracker/Chemicle_version/piano-deploy-frontend/piano-deploy-frontend/index2.html
+
 h²o video (subtitled h²o = hho): https://youtu.be/pAkXwV2A0SU
 
 <img width="958" height="508" alt="image" src="https://github.com/user-attachments/assets/77cf1cb5-dd67-4551-a492-9ce8b70d5839" />
